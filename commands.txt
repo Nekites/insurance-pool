@@ -1,0 +1,9 @@
+npm install
+npx hardhat compile
+npx hardhat test
+npx hardhat node
+npx hardhat ignition deploy ignition/modules/InsurancePool.ts --network localhost --reset
+python -m venv python/.venv
+python/.venv/Scripts/activate
+pip install -r python/requirements.txt
+python python/app.py

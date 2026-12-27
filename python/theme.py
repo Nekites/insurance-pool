@@ -1,0 +1,41 @@
+TILE = "#f4f9fa"
+WALL = "#dceaee"
+GROUT = "#c9dde3"
+INK = "#12344a"
+MUTED = "#4d6b7c"
+DISABLED = "#5f7b89"
+LINE = "#b5ccd5"
+WATER = "#3db2cd"
+WATER_GROUT = "#57c0d7"
+WATER_DEEP = "#1f8fb0"
+WATER_BACK = "#93cfde"
+SURFACE = "#8fd6e6"
+DEEP = "#0b6685"
+DEEP_HOVER = "#09597a"
+DEEP_PRESSED = "#07465f"
+DEEP_TINT = "#e0f0f4"
+RING = "#d8432f"
+RED = "#c2371f"
+RED_TINT = "#fbeae7"
+RED_PRESSED = "#f5d5cf"
+RED_LINE = "#dca79d"
+AMBER = "#8a5a00"
+GREEN = "#1f7050"
+WHITE = "#ffffff"
+
+SIGN = "Bahnschrift"
+TEXT = "Segoe UI"
+
+HERO = (SIGN, 34)
+TITLE = (SIGN, 20)
+AMOUNT = (SIGN, 24)
+CLAIM_AMOUNT = (SIGN, 16)
+TAB = (SIGN, 14)
+MARK = (SIGN, 12)
+ICON = ("Segoe MDL2 Assets", 8)
+STRONG = (TEXT, 11, "bold")
+BODY = (TEXT, 11)
+SMALL = (TEXT, 10)
+SMALL_STRONG = (TEXT, 10, "bold")
+
+RADIUS = 7
